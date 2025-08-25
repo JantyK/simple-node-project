@@ -1,3 +1,9 @@
+function helloWorld() {
+  const message = 'Hello, World!';
+  console.log(message);
+  return message;
+}
+
 function add() {
   const numberOne = parseFloat(process.env.NUMBER_ONE);
   const numberTwo = parseFloat(process.env.NUMBER_TWO);
@@ -12,4 +18,8 @@ function add() {
   return result;
 }
 
+// Call the hello world function
+helloWorld();
+
+// Call the add function
 add();
